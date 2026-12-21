@@ -1,11 +1,11 @@
 {
-    "spider": "http://oss4liview.moji.com/thd_file/2026/10/31/272e922132480799981a031067b6d722.jpg;md5;8605fb93b9d2ba66e702fdbfcc496159",
+    "spider": "http://oss4liview.moji.com/thd_file/2026/12/17/74a8b1cf80050a3170e365ac2bf8e255.jpg;md5;7fc76759d759b57c3b88278243182e6a",
     "wallpaper": "http://王二小放牛娃牛逼.999888987.xyz",
     "logo": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/3CEAE9E_773_wexfnw_20250911190012684newMediaFile.gif",
     "sites": [
         {
             "key": "Douban",
-            "name": "G🎬臻彩4K《已维5年》-全网-同步更(点播-分类)-头像换接口🐮",
+            "name": "🐮🎬GI臻彩4K《已维5年》-全网-同步更(点播-分类)-头像换接口🐮",
             "type": 3,
             "api": "csp_NewDouBanGuard",
             "indexs": 1,
@@ -64,6 +64,15 @@
             },
             "timeout": 120
         },
+              {
+            "key": "WexAiJuZhi",
+            "name": "💥橘汁┃秒播💥",
+            "type": 3,
+            "api": "csp_WexAiJuZhiGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
         {
             "key": "WexFengYe4K",
             "name": "💥小枫┃短剧💥",
@@ -82,15 +91,15 @@
             "quickSearch": 1,
             "changeable": 0
         },
-        {
-            "key": "WexAiGuaZi",
-            "name": "💥瓜子┃秒播💥",
-            "type": 3,
-            "api": "csp_WexAiGuaZiGuard",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 0
-        },
+    {
+      "key": "WexAiGuaZi",
+      "name": "💥瓜子┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiGuaZiGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
         {
             "key": "WexAiDuBoKu",
             "name": "💥独播┃秒播💥",
@@ -985,6 +994,30 @@
         "static-mozai.4gtv.tv"
     ],
     "lives": [
+                  {
+            "name": "千寻",
+            "type": 0,
+            "url": "http://smzb.bypbwxx.top/zhibo/shengma/%E7%A5%9E%E9%A9%AC99%E7%9B%B4%E6%92%AD.txt",
+            "epg": "http://epg.52sw.top:668/?ch={name}&date={date}",
+            "logo": "https://gongdian.top/tv/taibiao/{name}.png",
+            "playerType": 1,
+            "timeout": 10
+        },
+        {
+            "name": "无意EXO",
+            "type": 0,
+            "url": "https://yc.wya6.cn/pz/zh.php",
+            "ua": "okhttp/3.15",
+            "timeout": 10,
+            "playerType": 2,
+            "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}"
+        },
+             {
+            "name": "平台直播",
+            "type": 0,
+            "url": "http://47.120.41.246:8025/vip/jar/zb.php",
+            "playerType": 1
+        },
         {
             "name": "直播1",
             "type": 0,
@@ -993,6 +1026,7 @@
             "timeout": 10,
             "ua": "bingcha/1.1 (mianfeifenxiang) "
         },
+      
         {
             "name": "Kimentanm",
             "type": 0,
