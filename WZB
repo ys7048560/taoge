@@ -1,0 +1,189 @@
+{
+    "wallpaper": "https://tv.nxog.top/m/t/",
+    "logo": "http://photocq.photo.store.qq.com/psc?/V11uUnac04oFd4/MfrmMTLHnvDqwn.*PNQmVJMVkpLj76AVaT.G6xXCSdnNEiAee09X9FYK7XWkwz86RZ*aLdu1irUAKZMsEwm4lg!!/b&bo=eAB4AAAAAAACNxM!&rf=viewer_4",
+    "spider": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/6f1e49c30e53b2af23c1598713e5e808.jpg;md5;367b30616fb382b237c4b9105e41d5f2",
+    "warningText": "tv提示:\n📢接口软件长期维护 \n📢已更新5年多",
+    "lives": [
+        {
+            "name": "直播3",
+            "type": 0,
+            "url": "https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
+            "playerType": 1,
+            "timeout": 10,
+            "ua": "bingcha/1.1 (mianfeifenxiang) "
+        },
+          
+        {
+            "name": "ITV",
+            "type": 0,
+            "url": "http://rihou.cc:567/gggg.nzk",
+            "playerType": 1
+        }
+    ],
+    "sites": [
+        {
+            "key": "豆瓣2",
+            "name": "🎬臻彩4K《Gi已更5年》-全网资源-同步更(分类在点播)-头像换接口",
+            "type": 3,
+            "api": "csp_Douban",
+            "searchable": 0
+        },
+ 
+        {
+            "key": "荐片",
+            "name": "🧲奈非┃1080P",
+            "quickSearch": 0,
+            "changeable": "0",
+            "searchable": 1,
+            "timeout": 15,
+            "type": 3,
+            "api": "csp_Jianpian",
+            "style": {
+                "type": "rect",
+                "ratio": 1.333
+            },
+            "ext": "https://api.ztcgi.com",
+            "jar": "http://47.120.41.246:8025/vip/jar/xiaomi.php"
+        },
+
+
+        {
+            "key": "nangua",
+            "name": "🎃┃南瓜┃秒播",
+            "type": 3,
+            "api": "csp_NanGua",
+            "playerType": 2,
+            "jar": "https://ncstatic.clewm.net/rsrc/2025/0725/20/318ccef14687421637f5aa0ba1021e33.png;md5;939FFBC2941A28CA533F2653FA4B449E",
+            "ext": "7lj763gg0939795i017ii486k512jkihhilg9g0h96j865740113"
+        },
+
+   {
+      "name": "📦蒙太奇-少儿",
+      "key": "AppV7Mtq",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Mtq",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+    },
+    {
+      "name": "📦师兄-少儿",
+      "key": "AppV7Dsx",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Dsx",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+    },
+    {
+      "name": "🏃‍♂️‍➡️追剧少儿",
+      "key": "AppV7Zjdr",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Zjdr",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+    },
+    {
+      "name": "🍌小黄人-少儿",
+      "key": "AppV7Xhr",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Xhr",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
+    },
+
+                 {
+      "key": "剧圈",
+      "name": "🅰剧圈",
+      "type": 3,
+      "api": "csp_App99",
+      "ext": {
+        "host": "http://124.221.3.182:19987/app/bn",
+        "appkey": "d1f0c269eab74d93821fffc9befdbbba",
+        "versionName": "1.2.0",
+        "name": "剧圈圈",
+        "package": "com.qingtangxiaozhuan.xyz",
+        "buildNumber": "2002",
+        "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
+      }
+    },
+
+        {
+      "key": "热播影视",
+      "name": "🔥热播┃APP",
+      "type": 3,
+      "api": "csp_AppRJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "url": "http://v.rbotv.cn"
+      }
+      },
+              {
+            "key": "高中教育",
+            "name": "📚向上点",
+            "type": 3,
+            "api": "csp_Bili",
+            "searchable": 0,
+            "ext": "https://raw.githubusercontent.com/ys7048560/taoge/refs/heads/main/A/教育高中.js",
+            "jar": "https://raw.githubusercontent.com/ys7048560/taoge/refs/heads/main/A/z.jar;md5;1f6fa72ed91513d00f15b5aa710cf50d"
+        }
+    ],
+    "parses": [
+        {
+            "name": "刚哥无敌1",
+            "type": 0,
+            "url": "https://jx.xmflv.com/?url=",
+            "ext": {
+                "header": {
+                    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/110.0.0.0 Safari/537.36 Edg/110.0.1587.57"
+                }
+            }
+        },
+        {
+            "name": "丰",
+            "type": 1,
+            "url": "https://fzl4k.xyz/jx.php?url="
+        },
+        {
+            "name": "刚哥无敌2",
+            "type": 1,
+            "url": "https://mfjx.iwsyy.xyz/?url=",
+            "ext": {
+                "flag": [
+                    "qq",
+                    "腾讯",
+                    "qiyi",
+                    "爱奇艺",
+                    "奇艺",
+                    "youku",
+                    "优酷",
+                    "sohu",
+                    "搜狐",
+                    "letv",
+                    "乐视",
+                    "mgtv",
+                    "芒果",
+                    "tnmb",
+                    "seven",
+                    "bilibili",
+                    "1905"
+                ],
+                "header": {
+                    "User-Agent": "okhttp/4.9.1"
+                }
+            }
+        }
+    ]
+}W
