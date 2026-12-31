@@ -175,6 +175,13 @@
             "api": "csp_Douban",
             "searchable": 0
         },
+            {
+      "key": "七猫短剧",
+      "name": "七尾猫 | 短剧",
+      "type": 3,
+      "api": "csp_ShortQimao",
+      "genre": "shortdrama"
+    },
         {
             "key": "半日99",
             "name": "👑半日丨少儿",
@@ -495,13 +502,7 @@
                 "cookie": ""
             }
         },
-        {
-            "key": "荐片",
-            "name": "⏳┃荐片┃短剧",
-            "jar": "https://ncstatic.clewm.net/rsrc/2026/0416/12/9c6f4eee384d4e9184f7a751c4d10b16.png;md5;690CD77AEB20B09A8DD8E01DCBE660B6",
-            "api": "csp_JianPian",
-            "type": 3
-        },
+
               {
             "key": "橘汁4K",
             "name": "橘汁4K",
